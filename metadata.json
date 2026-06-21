@@ -1,0 +1,6 @@
+{
+  "name": "Gezgin",
+  "description": "Türkiye için yapay zeka destekli, saatlik ve nokta atışı dijital seyahat rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
